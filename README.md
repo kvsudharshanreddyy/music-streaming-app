@@ -1,4 +1,6 @@
-# MusicStreamingApp
+# Music Streaming App
+
+A music streaming application built using Angular, demonstrating core concepts like components, data binding, and modern UI design.
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.3.
 
