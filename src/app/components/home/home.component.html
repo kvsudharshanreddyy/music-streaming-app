@@ -1,0 +1,45 @@
+<div class="home-container">
+    <section class="experience-anywhere top-banner">
+        <div class="anywhere-box">
+            <div class="anywhere-content">
+                <h2>Experience the Music Anywhere</h2>
+                <p>Take your beats to the mountain tops, the deep forests, or the quietest valleys. Bob Music follows
+                    you everywhere.</p>
+                <div class="anywhere-stats">
+                    <div class="stat">
+                        <span class="stat-value">Lossless</span>
+                        <span class="stat-label">Audio Quality</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">Offline</span>
+                        <span class="stat-label">Listening</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured">
+        <div class="sargam-badge">🎶 Discover New Beats 🎶</div>
+        <h2>Featured Songs</h2>
+        <div class="song-grid">
+            <mat-card *ngFor="let song of featuredSongs" class="song-card" (click)="playSong(song)">
+                <img mat-card-image [src]="song.imageUrl" [alt]="song.title">
+                <mat-card-content>
+                    <h3>{{ song.title }}</h3>
+                    <p>{{ song.artistName }}</p>
+                </mat-card-content>
+            </mat-card>
+        </div>
+    </section>
+
+    <section class="artists">
+        <h2>Popular Artists</h2>
+        <div class="artist-grid">
+            <div *ngFor="let artist of popularArtists" class="artist-item" [routerLink]="['/artist', artist.id]">
+                <img [src]="artist.imageUrl" [alt]="artist.name">
+                <span>{{ artist.name }}</span>
+            </div>
+        </div>
+    </section>
+</div>

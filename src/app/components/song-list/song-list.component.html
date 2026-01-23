@@ -1,0 +1,47 @@
+<div class="song-list-container">
+    <h1>Browse All Songs</h1>
+
+    <table mat-table [dataSource]="songs" class="mat-elevation-z8 song-table">
+        <ng-container matColumnDef="play">
+            <th mat-header-cell *matHeaderCellDef></th>
+            <td mat-cell *matCellDef="let song">
+                <button mat-icon-button (click)="playSong(song)">
+                    <mat-icon>play_arrow</mat-icon>
+                </button>
+            </td>
+        </ng-container>
+
+        <ng-container matColumnDef="title">
+            <th mat-header-cell *matHeaderCellDef> Title </th>
+            <td mat-cell *matCellDef="let song"> {{song.title}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="artist">
+            <th mat-header-cell *matHeaderCellDef> Artist </th>
+            <td mat-cell *matCellDef="let song"> {{song.artistName}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="duration">
+            <th mat-header-cell *matHeaderCellDef> Duration </th>
+            <td mat-cell *matCellDef="let song"> {{formatDuration(song.duration)}} </td>
+        </ng-container>
+
+        <ng-container matColumnDef="actions">
+            <th mat-header-cell *matHeaderCellDef></th>
+            <td mat-cell *matCellDef="let song">
+                <button mat-icon-button [matMenuTriggerFor]="menu">
+                    <mat-icon>more_vert</mat-icon>
+                </button>
+                <mat-menu #menu="matMenu">
+                    <button mat-menu-item *ngFor="let playlist of playlists"
+                        (click)="addToPlaylist(playlist.id, song.id)">
+                        <span>Add to {{playlist.name}}</span>
+                    </button>
+                </mat-menu>
+            </td>
+        </ng-container>
+
+        <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+        <tr mat-row *matRowDef="let row; columns: displayedColumns;" class="song-row"></tr>
+    </table>
+</div>

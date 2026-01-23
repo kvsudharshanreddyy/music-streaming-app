@@ -1,0 +1,53 @@
+<div class="playlist-container">
+    <div class="sargam-badge">🎴 Your Collections 🎴</div>
+    <div class="sidebar">
+        <h2>Your Playlists</h2>
+        <div class="add-playlist">
+            <mat-form-field appearance="outline">
+                <mat-label>New Playlist</mat-label>
+                <input matInput [(ngModel)]="newPlaylistName" (keyup.enter)="createPlaylist()">
+                <button mat-icon-button matSuffix (click)="createPlaylist()">
+                    <mat-icon>add</mat-icon>
+                </button>
+            </mat-form-field>
+        </div>
+        <mat-selection-list [multiple]="false">
+            <mat-list-option *ngFor="let playlist of playlists" (click)="selectPlaylist(playlist.id)"
+                [selected]="selectedPlaylist?.id === playlist.id">
+                <mat-icon matListItemIcon>playlist_play</mat-icon>
+                <div matListItemTitle>{{playlist.name}}</div>
+                <button mat-icon-button (click)="deletePlaylist(playlist.id); $event.stopPropagation()">
+                    <mat-icon>delete</mat-icon>
+                </button>
+            </mat-list-option>
+        </mat-selection-list>
+    </div>
+
+    <div class="content" *ngIf="selectedPlaylist">
+        <div class="playlist-header">
+            <mat-icon class="header-icon">playlist_play</mat-icon>
+            <div class="header-text">
+                <span class="header-subtitle">Playlist</span>
+                <h1>{{selectedPlaylist.name}}</h1>
+            </div>
+        </div>
+        <mat-list>
+            <mat-list-item *ngFor="let song of playlistSongs" class="song-item">
+                <mat-icon matListItemIcon>music_note</mat-icon>
+                <div matListItemTitle>{{song.title}}</div>
+                <div matListItemLine>{{song.artistName}}</div>
+                <button mat-icon-button (click)="removeSong(song.id)" matListItemMeta>
+                    <mat-icon>remove_circle_outline</mat-icon>
+                </button>
+            </mat-list-item>
+            <div *ngIf="playlistSongs.length === 0" class="empty-state">
+                <p>No songs in this playlist yet. Go to <a routerLink="/songs">Browse</a> to add some!</p>
+            </div>
+        </mat-list>
+    </div>
+
+    <div class="content empty" *ngIf="!selectedPlaylist">
+        <mat-icon class="huge-icon">queue_music</mat-icon>
+        <p>Select a playlist to view its songs.</p>
+    </div>
+</div>

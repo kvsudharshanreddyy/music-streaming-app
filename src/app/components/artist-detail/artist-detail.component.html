@@ -1,0 +1,23 @@
+<div class="artist-detail-container" *ngIf="artist">
+    <div class="header" [style.backgroundImage]="'url(' + artist.imageUrl + ')'">
+        <div class="overlay">
+            <h1>{{artist.name}}</h1>
+            <p class="bio">{{artist.bio}}</p>
+            <button mat-raised-button color="accent" (click)="playSong(songs[0])" *ngIf="songs.length > 0">
+                <mat-icon>play_arrow</mat-icon> Play Top Tracks
+            </button>
+        </div>
+    </div>
+
+    <div class="songs-section">
+        <h2>Top Tracks</h2>
+        <mat-list>
+            <mat-list-item *ngFor="let song of songs" class="song-item" (click)="playSong(song)">
+                <mat-icon matListItemIcon>play_circle_outline</mat-icon>
+                <div matListItemTitle>{{song.title}}</div>
+                <div matListItemLine>{{song.albumTitle}}</div>
+                <span matListItemMeta>{{song.duration | number:'1.0-0'}}s</span>
+            </mat-list-item>
+        </mat-list>
+    </div>
+</div>

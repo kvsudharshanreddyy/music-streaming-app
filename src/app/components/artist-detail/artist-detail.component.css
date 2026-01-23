@@ -1,0 +1,73 @@
+.artist-detail-container {
+    min-height: 100vh;
+}
+
+.header {
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, var(--bg-deep) 0%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 5rem;
+}
+
+.overlay h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: -4px;
+    background: linear-gradient(135deg, #fff 30%, rgba(255, 255, 255, 0.5) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.bio {
+    max-width: 700px;
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+.songs-section {
+    padding: 5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.songs-section h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--text-primary);
+}
+
+.song-item {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: var(--radius-sm);
+    margin-bottom: 0.75rem;
+    padding: 1rem;
+    background: var(--bg-glass);
+    border: 1px solid transparent;
+}
+
+.song-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.1);
+    transform: translateX(10px);
+}

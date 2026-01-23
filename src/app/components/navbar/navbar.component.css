@@ -1,0 +1,233 @@
+.navbar {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: var(--glass-blur);
+  background: rgba(12, 12, 14, 0.8) !important;
+  border-bottom: var(--glass-border);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  padding: 0.75rem 2rem;
+}
+
+.nav-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.nav-subtitle {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.25rem;
+  text-transform: uppercase;
+  color: #fff;
+  font-weight: 600;
+  opacity: 0.9;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 1);
+}
+
+.mini-wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.mini-wave span {
+  width: 2px;
+  height: 8px;
+  background: var(--accent-secondary);
+  border-radius: 1px;
+  animation: mini-wave 1s ease-in-out infinite;
+  opacity: 0.4;
+  box-shadow: 0 0 5px var(--accent-secondary);
+}
+
+.mini-wave span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.mini-wave span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes mini-wave {
+
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+
+  50% {
+    transform: scaleY(2);
+  }
+}
+
+.logo {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 1.75rem;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ffffff 0%, #ffff8d 50%, #fff176 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -1px;
+  filter: drop-shadow(0 0 12px rgba(255, 255, 204, 0.6));
+  text-shadow: none;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.9));
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.active-link {
+  color: var(--accent-secondary) !important;
+  position: relative;
+}
+
+.active-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--grad-accent);
+  border-radius: 2px;
+  box-shadow: var(--shadow-cyan);
+}
+
+mat-button {
+  border-radius: var(--radius-md);
+  padding: 8px 20px;
+  margin: 0 8px;
+  color: var(--text-secondary);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+mat-button:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 0 15px rgba(0, 242, 255, 0.1);
+}
+
+mat-button {
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+mat-icon-button {
+  background: var(--bg-glass);
+  border-radius: 50%;
+  margin: 0 8px;
+  color: var(--text-secondary);
+  border: var(--glass-border);
+}
+
+mat-icon-button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--accent-secondary);
+  box-shadow: var(--shadow-cyan);
+}
+
+::ng-deep .premium-menu {
+  background: rgba(12, 12, 14, 0.95) !important;
+  backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  border-radius: var(--radius-md) !important;
+  padding: 8px 0;
+}
+
+.profile-header {
+  padding: 16px 20px;
+  min-width: 200px;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.username {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+}
+
+.plan {
+  font-size: 0.8rem;
+  color: var(--accent-secondary);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+::ng-deep .mat-mdc-menu-item {
+  color: var(--text-secondary) !important;
+  padding: 0 20px !important;
+}
+
+::ng-deep .mat-mdc-menu-item:hover {
+  background: rgba(255, 255, 255, 0.05) !important;
+  color: var(--text-primary) !important;
+}
+
+::ng-deep .mat-mdc-menu-item mat-icon {
+  color: var(--accent-primary) !important;
+  margin-right: 12px !important;
+}
+
+.sargam-ticker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+  display: flex;
+  align-items: center;
+  opacity: 0.25;
+  filter: blur(1px);
+}
+
+.ticker-content {
+  display: flex;
+  white-space: nowrap;
+  animation: ticker 30s linear infinite;
+  gap: 4rem;
+}
+
+.ticker-content span {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: 0.5rem;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+@keyframes ticker {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}

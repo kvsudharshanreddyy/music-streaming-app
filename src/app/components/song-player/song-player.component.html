@@ -1,0 +1,33 @@
+<div class="player-bar" *ngIf="currentSong">
+    <div class="song-info">
+        <img [src]="currentSong.imageUrl" alt="Album Art">
+        <div class="details">
+            <span class="title">{{ currentSong.title }}</span>
+            <span class="artist">{{ currentSong.artistName }}</span>
+        </div>
+    </div>
+
+    <div class="controls">
+        <div class="buttons">
+            <button mat-icon-button><mat-icon>skip_previous</mat-icon></button>
+            <button mat-fab color="accent" (click)="togglePlay()">
+                <mat-icon>{{ isPlaying ? 'pause' : 'play_arrow' }}</mat-icon>
+            </button>
+            <button mat-icon-button><mat-icon>skip_next</mat-icon></button>
+        </div>
+        <div class="progress">
+            <span>{{ formatTime(currentTime) }}</span>
+            <mat-slider min="0" [max]="duration" step="1">
+                <input matSliderThumb [value]="currentTime" (input)="onSeek($event)">
+            </mat-slider>
+            <span>{{ formatTime(duration) }}</span>
+        </div>
+    </div>
+
+    <div class="volume">
+        <mat-icon>volume_up</mat-icon>
+        <mat-slider min="0" max="1" step="0.1">
+            <input matSliderThumb value="0.7">
+        </mat-slider>
+    </div>
+</div>

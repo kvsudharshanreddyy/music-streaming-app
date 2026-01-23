@@ -1,0 +1,129 @@
+.song-list-container {
+    padding: 3rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.song-list-container::after {
+    content: '';
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(191, 0, 255, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: -1;
+    filter: blur(100px);
+    animation: anti-gravity-float 12s ease-in-out infinite;
+}
+
+@keyframes anti-gravity-float {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0.3;
+    }
+
+    50% {
+        transform: translate(-30px, 30px) scale(1.2);
+        opacity: 0.6;
+    }
+}
+
+.song-list-container::before {
+    content: "🎶 Browse Your Tunes 🎶";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #4a0e4e 0%, #1e3a8a 50%, #0f172a 100%);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.song-table {
+    width: 100%;
+    background: var(--bg-glass);
+    backdrop-filter: var(--glass-blur);
+    border: var(--glass-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.song-table:hover {
+    transform: perspective(1000px) rotateX(0deg);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 255, 255, 0.4);
+}
+
+.song-row {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.song-row:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    color: var(--text-primary);
+    position: relative;
+    display: inline-block;
+}
+
+h1::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: var(--grad-accent);
+    border-radius: 2px;
+}
+
+h1:hover {
+    transform: perspective(500px) rotateX(5deg) translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 255, 255, 0.4);
+}
+
+::ng-deep th.mat-header-cell {
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+::ng-deep td.mat-cell {
+    color: var(--text-secondary);
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+::ng-deep .mat-row:hover .mat-cell {
+    color: var(--text-primary);
+}
+
+::ng-deep .mat-column-title {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+::ng-deep .mat-column-duration {
+    font-family: 'Inter', monospace;
+    color: var(--text-muted);
+}
