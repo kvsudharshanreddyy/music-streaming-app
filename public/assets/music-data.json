@@ -1,0 +1,565 @@
+{
+  "songs": [
+    {
+      "id": "s1",
+      "title": "Kesariya (From \"Brahmastra\")",
+      "artistId": "a_213157068",
+      "artistName": "Pritam, Arijit Singh & Amitabh Bhattacharya",
+      "albumId": "al_1635013814",
+      "albumTitle": "Kesariya (From \"Brahmastra\") - Single",
+      "duration": 268,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/4c/5c/384c5c8f-3ff8-e457-b2f7-3158ce108649/mzaf_12389299033886433185.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/13/ca/9f13ca3b-e533-03e0-f19a-f0aaa774581d/196589311191.jpg/600x600bb.jpg",
+      "genre": "Hindi"
+    },
+    {
+      "id": "s2",
+      "title": "Srivalli",
+      "artistId": "a_401698843",
+      "artistName": "Sid Sriram",
+      "albumId": "al_1602184415",
+      "albumTitle": "Pushpa - The Rise, Part. 01 (Original Motion Picture Soundtrack)",
+      "duration": 221,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/4a/e3/9b4ae3a2-43ee-dd7b-0474-3b7e914513cf/mzaf_10743675123561433132.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ec/34/7b/ec347b9b-0add-c529-4746-799277a5e1c0/cover.jpg/600x600bb.jpg",
+      "genre": "Telugu"
+    },
+    {
+      "id": "s3",
+      "title": "Arabic Kuthu (From \"Beast\")",
+      "artistId": "a_480976476",
+      "artistName": "Anirudh Ravichander & Jonita Gandhi",
+      "albumId": "al_1609970851",
+      "albumTitle": "Arabic Kuthu (From \"Beast\") - Single",
+      "duration": 280,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0b/83/a7/0b83a7a8-4911-221c-4fa1-ecd4ab7e7750/mzaf_4636221010938715732.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e9/19/b9/e919b921-d5a8-9e9a-8508-3551da375aee/196626458629.jpg/600x600bb.jpg",
+      "genre": "Tamil"
+    },
+    {
+      "id": "s4",
+      "title": "Ra Ra Rakkamma (From \"Vikrant Rona\")",
+      "artistId": "a_381334170",
+      "artistName": "Nakash Aziz, Sunidhi Chauhan & B. Ajaneesh Loknath",
+      "albumId": "al_1625664472",
+      "albumTitle": "Ra Ra Rakkamma (From \"Vikrant Rona\") - Single",
+      "duration": 218,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/55/4c/f4/554cf459-e526-de27-3e2c-8ffc33e5ec91/mzaf_14533636299327274920.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/50/3a/1c503af8-bfc0-4228-979d-b0a51370ef65/8903431880178_cover.jpg/600x600bb.jpg",
+      "genre": "Kannada"
+    },
+    {
+      "id": "s5",
+      "title": "Malare",
+      "artistId": "a_20510558",
+      "artistName": "Vijay Yesudas",
+      "albumId": "al_1066772333",
+      "albumTitle": "Premam (Original Motion Picture Soundtrack)",
+      "duration": 316,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/59/b4/4159b41b-708b-8140-d758-e8da1ed7bedd/mzaf_7080443034849106781.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/6f/3c/cd/6f3ccd36-2a0f-0c4e-ce51-5aebcf9e9f84/cover.jpg/600x600bb.jpg",
+      "genre": "Malayalam"
+    },
+    {
+      "id": "s6",
+      "title": "Tum Hi Ho",
+      "artistId": "a_266194090",
+      "artistName": "Mithoon & Arijit Singh",
+      "albumId": "al_1073359412",
+      "albumTitle": "Aashiqui 2 (Original Motion Picture Soundtrack)",
+      "duration": 262,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/1d/3f/611d3f53-8d7b-8455-c66a-af21f28db1cb/mzaf_3524364971696240598.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/23/ee/bb23eeed-0c35-4f1d-2b11-485622777ae4/8902894353007_cover.jpg/600x600bb.jpg",
+      "genre": "Hindi"
+    },
+    {
+      "id": "s7",
+      "title": "Param Sundari",
+      "artistId": "a_3249567",
+      "artistName": "A.R. Rahman & Shreya Ghoshal",
+      "albumId": "al_1576395277",
+      "albumTitle": "Mimi (Original Motion Picture Soundtrack)",
+      "duration": 200,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/af/f0/37aff08b-cdfd-ae7e-7f0a-251d07f342d0/mzaf_4304999715906555670.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0d/4a/71/0d4a71dd-b09d-50b4-b1e9-6c13ab4bdd1e/886449445875.jpg/600x600bb.jpg",
+      "genre": "Hindi"
+    },
+    {
+      "id": "s8",
+      "title": "Naatu Naatu (From \"RRR\")",
+      "artistId": "a_522895310",
+      "artistName": "Rahul Sipligunj, Kaala Bhairava & M.M. Keeravani",
+      "albumId": "al_1594544793",
+      "albumTitle": "Naatu Naatu (From \"RRR\") - Single",
+      "duration": 214,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/dd/a4/8edda474-3fe1-3fe6-43d3-765db520a29b/mzaf_11740310005222997767.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/39/14/dd3914e5-a2f3-b355-51f3-9a1f0e3ca246/8903431853592_cover.jpg/600x600bb.jpg",
+      "genre": "Telugu"
+    },
+    {
+      "id": "s9",
+      "title": "Why This Kolaveri Di ? (The Soup of Love)",
+      "artistId": "a_480976476",
+      "artistName": "Anirudh Ravichander & Dhanush",
+      "albumId": "al_514729309",
+      "albumTitle": "3 (Original Motion Picture Soundtrack) [Telugu]",
+      "duration": 260,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/b6/47/9cb647c8-7a88-e45a-3d96-26d60432fd9e/mzaf_18327520659217913330.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/07/86/83/07868369-2b62-343b-9993-4311f9d59dfa/886443435902.jpg/600x600bb.jpg",
+      "genre": "Tamil"
+    },
+    {
+      "id": "s10",
+      "title": "Jai Ho! (You Are My Destiny) [feat. Nicole Scherzinger]",
+      "artistId": "a_3249567",
+      "artistName": "A.R. Rahman & The Pussycat Dolls",
+      "albumId": "al_1445277968",
+      "albumTitle": "Jai Ho! (You Are My Destiny) [feat. Nicole Scherzinger] - Single",
+      "duration": 222,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/c6/39/43c63936-05a7-6c45-ebb0-bb170886dc53/mzaf_5453553336720503044.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/92/ca/a892ca65-89ae-7ce3-ce08-e5aef83cfd11/00602527009230.rgb.jpg/600x600bb.jpg",
+      "genre": "Hindi"
+    },
+    {
+      "id": "s11",
+      "title": "Kaavaalaa (From \"Jailer\")",
+      "artistId": "a_128637418",
+      "artistName": "Shilpa Rao, Anirudh Ravichander & Arunraja Kamaraj",
+      "albumId": "al_1695879347",
+      "albumTitle": "Kaavaalaa (From \"Jailer\") - Single",
+      "duration": 191,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/17/86/a517861e-ea79-edaa-0b43-82c9e75c0beb/mzaf_16913299593822611847.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/87/97/75/879775f4-51f6-dda5-9e13-f762d8f9a1fd/197189290183.jpg/600x600bb.jpg",
+      "genre": "Tamil"
+    },
+    {
+      "id": "s12",
+      "title": "Pasoori",
+      "artistId": "a_1455678037",
+      "artistName": "Ali Sethi & Shae Gill",
+      "albumId": "al_1623236803",
+      "albumTitle": "Coke Studio (Season 14)",
+      "duration": 224,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/4e/f5/884ef56d-02fd-353f-a69a-7ab22908be9d/mzaf_11328299288847386336.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3c/ab/42/3cab42d4-ddc2-2496-c60d-ead1ad48139b/cover.jpg/600x600bb.jpg",
+      "genre": "Urdu"
+    },
+    {
+      "id": "s13",
+      "title": "Singara Siriye (From \"Kantara\")",
+      "artistId": "a_1174881357",
+      "artistName": "B. Ajaneesh Loknath, Vijay Prakash, Ananya Bhat & Nagraj Panar Valtur",
+      "albumId": "al_1705945406",
+      "albumTitle": "Kantara (Original Motion Picture Soundtrack) - EP",
+      "duration": 282,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/3e/87/383e870d-d19a-ffac-0ef4-6fa188aa2992/mzaf_3402900526629964306.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/08/1e/a0/081ea00b-1dd6-876f-860a-a0add84d317e/8904337278427.jpg/600x600bb.jpg",
+      "genre": "Kannada"
+    },
+    {
+      "id": "s14",
+      "title": "Oo Antava Pushpa",
+      "artistId": "a_1531933529",
+      "artistName": "DeeJay Hemant Raj",
+      "albumId": "al_1609992673",
+      "albumTitle": "Oo Antava Pushpa - Single",
+      "duration": 126,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/99/1c/64/991c649d-4b93-d076-56eb-709258d88fc2/mzaf_10221342803885506600.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/e9/12/cbe9120b-2f7c-c379-24e2-01cec564bc5f/5059950613537_cover.jpg/600x600bb.jpg",
+      "genre": "Telugu"
+    },
+    {
+      "id": "s15",
+      "title": "Apna Bana Le (From \"Bhediya\")",
+      "artistId": "a_484568188",
+      "artistName": "Arijit Singh, Sachin-Jigar & Amitabh Bhattacharya",
+      "albumId": "al_1653219847",
+      "albumTitle": "Apna Bana Le (From \"Bhediya\") - Single",
+      "duration": 262,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/09/51/0d/09510dea-6579-5cd0-b13b-696abc2c520b/mzaf_10718921821360997069.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2e/0b/c0/2e0bc070-112f-a827-6ad8-6bc64f7caaff/840214460180.png/600x600bb.jpg",
+      "genre": "Hindi"
+    },
+    {
+      "id": "s16",
+      "title": "Chaleya",
+      "artistId": "a_480976476",
+      "artistName": "Anirudh Ravichander, Arijit Singh, Shilpa Rao & Kumaar",
+      "albumId": "al_1705952061",
+      "albumTitle": "Jawan (Original Motion Picture Soundtrack)",
+      "duration": 200,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/05/d9/7605d905-f631-517d-df7f-e162affcd414/mzaf_9976541859961700749.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bb/f4/f5/bbf4f511-3c12-c25e-a475-b6d06faa8c13/8902894362047_cover.jpg/600x600bb.jpg",
+      "genre": "Hindi"
+    },
+    {
+      "id": "s18",
+      "title": "Varaha Roopam Daiva Va Rishtam",
+      "artistId": "a_1174881357",
+      "artistName": "B. Ajaneesh Loknath & Sai Vignesh",
+      "albumId": "al_1705945406",
+      "albumTitle": "Kantara (Original Motion Picture Soundtrack) - EP",
+      "duration": 276,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/06/bf/cf06bfe2-fe7c-8dc6-c0d5-22d32fc56427/mzaf_33530269438396467.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/08/1e/a0/081ea00b-1dd6-876f-860a-a0add84d317e/8904337278427.jpg/600x600bb.jpg",
+      "genre": "Kannada"
+    },
+    {
+      "id": "s19",
+      "title": "Jhoome Jo Pathaan",
+      "artistId": "a_189711536",
+      "artistName": "Vishal & Shekhar, Arijit Singh, Sukriti Kakar, Vishal Dadlani & Shekhar Ravjiani",
+      "albumId": "al_1659644976",
+      "albumTitle": "Pathaan (Original Motion Picture Soundtrack)",
+      "duration": 208,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/80/45/be8045ce-1ce5-b099-fc9d-7141b1d3d6f2/mzaf_10087280935419764280.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8d/6a/19/8d6a197e-2aaa-5504-cd43-533351597487/Pathaan-Album-Audio-Cover-Final.jpg/600x600bb.jpg",
+      "genre": "Hindi"
+    },
+    {
+      "id": "s20",
+      "title": "Darshana (Hridayam)",
+      "artistId": "a_1528350076",
+      "artistName": "Shangeerththan",
+      "albumId": "al_1620763694",
+      "albumTitle": "Darshana (Hridayam) - Single",
+      "duration": 122,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b6/55/65/b6556556-7aa0-de01-d33b-b0a58b16b4ea/mzaf_7770297109763908884.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/d4/e9/f7d4e903-2ed2-f4df-0dc5-af164f027acf/artwork.jpg/600x600bb.jpg",
+      "genre": "Malayalam"
+    },
+    {
+      "id": "s21",
+      "title": "Enjoy Enjaami",
+      "artistId": "a_732910303",
+      "artistName": "Dhee, Arivu & Santhosh Narayanan",
+      "albumId": "al_1862104925",
+      "albumTitle": "Enjoy Enjaami - Single",
+      "duration": 280,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/91/f0/8491f015-06e7-aec5-9c4c-7e34582e69ba/mzaf_1703378190570820580.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/41/e3/a241e385-b9e1-b378-9564-9c3aae40a4b8/25UM1IM25723.rgb.jpg/600x600bb.jpg",
+      "genre": "Tamil"
+    },
+    {
+      "id": "s22",
+      "title": "Rowdy Baby",
+      "artistId": "a_117922971",
+      "artistName": "Dhanush & Dhee",
+      "albumId": "al_1702730225",
+      "albumTitle": "Maari 2 (Original Motion Picture Soundtrack) - Single",
+      "duration": 281,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/17/90/911790e5-27e3-6021-da30-bddf59576e3d/mzaf_3831305118076812899.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/09/0b/4f/090b4ffb-f4eb-f975-ae79-ce5446eeabc8/718598836276.jpg/600x600bb.jpg",
+      "genre": "Tamil"
+    },
+    {
+      "id": "s23",
+      "title": "Butta Bomma (Remix) [From \"Ala Vaikunthapurramuloo\"]",
+      "artistId": "a_317563611",
+      "artistName": "Thaman S., Armaan Malik & Saraswati Putra Ramajogayya Sastry",
+      "albumId": "al_1736706821",
+      "albumTitle": "Butta Bomma (Remix) [From \"Ala Vaikunthapurramuloo\"] - Single",
+      "duration": 198,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/28/e0/d3/28e0d30a-2afe-66e4-ac03-69b6d779fecd/mzaf_7857615290499608693.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/aa/48/46aa4863-c1ec-4574-e98e-80b8c1f3ef69/cover.jpg/600x600bb.jpg",
+      "genre": "Telugu"
+    },
+    {
+      "id": "s24",
+      "title": "Samajavaragamana (From \"Ala Vaikunthapurramuloo\")",
+      "artistId": "a_317563611",
+      "artistName": "Thaman S. & Sid Sriram",
+      "albumId": "al_1481685063",
+      "albumTitle": "Samajavaragamana (From \"Ala Vaikunthapurramuloo\") - Single",
+      "duration": 220,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/15/98/941598ae-7248-357a-1e07-be7d50ea7b08/mzaf_11251795343892643096.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/98/c1/5398c1cf-7c16-24a6-bfa3-391dc6015376/cover.jpg/600x600bb.jpg",
+      "genre": "Telugu"
+    },
+    {
+      "id": "s25",
+      "title": "Gerua",
+      "artistId": "a_213157068",
+      "artistName": "Pritam, Arijit Singh & Antara Mitra",
+      "albumId": "al_1057567669",
+      "albumTitle": "Dilwale (Original Motion Picture Soundtrack)",
+      "duration": 346,
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/13/30/88133076-74ab-6a7f-1e9e-ef793477787f/mzaf_10030606483921511576.plus.aac.p.m4a",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/13/34/f51334f2-5e97-d82b-8fff-c935106d6450/mzm.joekxfas.jpg/600x600bb.jpg",
+      "genre": "Hindi"
+    }
+  ],
+  "artists": [
+    {
+      "id": "a_213157068",
+      "name": "Pritam, Arijit Singh & Amitabh Bhattacharya",
+      "bio": "Popular artist known for Bollywood.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/e/e0/Arijit_Singh.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_401698843",
+      "name": "Sid Sriram",
+      "bio": "Popular artist known for Telugu.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/f/f1/Sid_Sriram.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_480976476",
+      "name": "Anirudh Ravichander & Jonita Gandhi",
+      "bio": "Popular artist known for Tamil.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/b/be/Anirudh_Ravichander.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_381334170",
+      "name": "Nakash Aziz, Sunidhi Chauhan & B. Ajaneesh Loknath",
+      "bio": "Popular artist known for Soundtrack.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/d/de/Sunidhi_Chauhan_02.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_20510558",
+      "name": "Vijay Yesudas",
+      "bio": "Popular artist known for Regional Indian.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/2/22/Vijay_Yesudas_%28TUI%29_-_2016.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_266194090",
+      "name": "Mithoon & Arijit Singh",
+      "bio": "Popular artist known for Bollywood.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/1/1a/Arijit_Singh.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_3249567",
+      "name": "A.R. Rahman & Shreya Ghoshal",
+      "bio": "Popular artist known for Bollywood.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/f/f6/A._R._Rahman.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_522895310",
+      "name": "Rahul Sipligunj, Kaala Bhairava & M.M. Keeravani",
+      "bio": "Popular artist known for Telugu.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/5/52/M._M._Keeravani_at_Golden_Globe_Awards_2023.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_128637418",
+      "name": "Shilpa Rao, Anirudh Ravichander & Arunraja Kamaraj",
+      "bio": "Popular artist known for Tamil.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/4/4e/Shilpa_Rao.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_1455678037",
+      "name": "Ali Sethi & Shae Gill",
+      "bio": "Popular artist known for Asia.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/8/86/Ali_Sethi.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_1174881357",
+      "name": "B. Ajaneesh Loknath, Vijay Prakash, Ananya Bhat & Nagraj Panar Valtur",
+      "bio": "Popular artist known for Soundtrack.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/c/c8/B._Ajaneesh_Loknath_at_MMRDA_ground_Mumbai_in_2018.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_1531933529",
+      "name": "DeeJay Hemant Raj",
+      "bio": "Popular artist known for Instrumental.",
+      "imageUrl": "https://images.unsplash.com/photo-1571266028243-3716f02d2d2e?q=80&w=600&h=600&auto=format&fit=crop"
+    },
+    {
+      "id": "a_484568188",
+      "name": "Arijit Singh, Sachin-Jigar & Amitabh Bhattacharya",
+      "bio": "Popular artist known for Bollywood.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/e/e0/Arijit_Singh.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_189711536",
+      "name": "Vishal & Shekhar, Arijit Singh, Sukriti Kakar, Vishal Dadlani & Shekhar Ravjiani",
+      "bio": "Popular artist known for Bollywood.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/1/1e/Vishal-Shekhar_Indian_Idol_Junior_press_conference.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_1528350076",
+      "name": "Shangeerththan",
+      "bio": "Popular artist known for Singer/Songwriter.",
+      "imageUrl": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?q=80&w=600&h=600&auto=format&fit=crop"
+    },
+    {
+      "id": "a_732910303",
+      "name": "Dhee, Arivu & Santhosh Narayanan",
+      "bio": "Popular artist known for Hip-Hop/Rap.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/6/64/Santhosh_Narayanan_and_his_Wife_at_%27Kadugu%27_Movie_Premiere.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_117922971",
+      "name": "Dhanush & Dhee",
+      "bio": "Popular artist known for Soundtrack.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/1/1d/Dhanush_at_the_Filmfare_Awards_South_2017_Press_Meet.jpg&w=600&h=600&fit=cover"
+    },
+    {
+      "id": "a_317563611",
+      "name": "Thaman S., Armaan Malik & Saraswati Putra Ramajogayya Sastry",
+      "bio": "Popular artist known for Telugu.",
+      "imageUrl": "https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/0/05/Armaan_Malik_2016.jpg&w=600&h=600&fit=cover"
+    }
+  ],
+  "albums": [
+    {
+      "id": "al_1635013814",
+      "title": "Kesariya (From \"Brahmastra\") - Single",
+      "artistId": "a_213157068",
+      "releaseYear": 2022,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/13/ca/9f13ca3b-e533-03e0-f19a-f0aaa774581d/196589311191.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1602184415",
+      "title": "Pushpa - The Rise, Part. 01 (Original Motion Picture Soundtrack)",
+      "artistId": "a_401698843",
+      "releaseYear": 2021,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ec/34/7b/ec347b9b-0add-c529-4746-799277a5e1c0/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1609970851",
+      "title": "Arabic Kuthu (From \"Beast\") - Single",
+      "artistId": "a_480976476",
+      "releaseYear": 2022,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e9/19/b9/e919b921-d5a8-9e9a-8508-3551da375aee/196626458629.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1625664472",
+      "title": "Ra Ra Rakkamma (From \"Vikrant Rona\") - Single",
+      "artistId": "a_381334170",
+      "releaseYear": 2022,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/50/3a/1c503af8-bfc0-4228-979d-b0a51370ef65/8903431880178_cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1066772333",
+      "title": "Premam (Original Motion Picture Soundtrack)",
+      "artistId": "a_20510558",
+      "releaseYear": 2015,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/6f/3c/cd/6f3ccd36-2a0f-0c4e-ce51-5aebcf9e9f84/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1073359412",
+      "title": "Aashiqui 2 (Original Motion Picture Soundtrack)",
+      "artistId": "a_266194090",
+      "releaseYear": 2013,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/23/ee/bb23eeed-0c35-4f1d-2b11-485622777ae4/8902894353007_cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1576395277",
+      "title": "Mimi (Original Motion Picture Soundtrack)",
+      "artistId": "a_3249567",
+      "releaseYear": 2021,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0d/4a/71/0d4a71dd-b09d-50b4-b1e9-6c13ab4bdd1e/886449445875.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1594544793",
+      "title": "Naatu Naatu (From \"RRR\") - Single",
+      "artistId": "a_522895310",
+      "releaseYear": 2021,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/39/14/dd3914e5-a2f3-b355-51f3-9a1f0e3ca246/8903431853592_cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_514729309",
+      "title": "3 (Original Motion Picture Soundtrack) [Telugu]",
+      "artistId": "a_480976476",
+      "releaseYear": 2011,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/07/86/83/07868369-2b62-343b-9993-4311f9d59dfa/886443435902.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1445277968",
+      "title": "Jai Ho! (You Are My Destiny) [feat. Nicole Scherzinger] - Single",
+      "artistId": "a_3249567",
+      "releaseYear": 2009,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/92/ca/a892ca65-89ae-7ce3-ce08-e5aef83cfd11/00602527009230.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1695879347",
+      "title": "Kaavaalaa (From \"Jailer\") - Single",
+      "artistId": "a_128637418",
+      "releaseYear": 2023,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/87/97/75/879775f4-51f6-dda5-9e13-f762d8f9a1fd/197189290183.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1623236803",
+      "title": "Coke Studio (Season 14)",
+      "artistId": "a_1455678037",
+      "releaseYear": 2022,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3c/ab/42/3cab42d4-ddc2-2496-c60d-ead1ad48139b/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1705945406",
+      "title": "Kantara (Original Motion Picture Soundtrack) - EP",
+      "artistId": "a_1174881357",
+      "releaseYear": 2022,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/08/1e/a0/081ea00b-1dd6-876f-860a-a0add84d317e/8904337278427.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1609992673",
+      "title": "Oo Antava Pushpa - Single",
+      "artistId": "a_1531933529",
+      "releaseYear": 2022,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/e9/12/cbe9120b-2f7c-c379-24e2-01cec564bc5f/5059950613537_cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1653219847",
+      "title": "Apna Bana Le (From \"Bhediya\") - Single",
+      "artistId": "a_484568188",
+      "releaseYear": 2022,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2e/0b/c0/2e0bc070-112f-a827-6ad8-6bc64f7caaff/840214460180.png/600x600bb.jpg"
+    },
+    {
+      "id": "al_1705952061",
+      "title": "Jawan (Original Motion Picture Soundtrack)",
+      "artistId": "a_480976476",
+      "releaseYear": 2023,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bb/f4/f5/bbf4f511-3c12-c25e-a475-b6d06faa8c13/8902894362047_cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1659644976",
+      "title": "Pathaan (Original Motion Picture Soundtrack)",
+      "artistId": "a_189711536",
+      "releaseYear": 2022,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8d/6a/19/8d6a197e-2aaa-5504-cd43-533351597487/Pathaan-Album-Audio-Cover-Final.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1620763694",
+      "title": "Darshana (Hridayam) - Single",
+      "artistId": "a_1528350076",
+      "releaseYear": 2022,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/d4/e9/f7d4e903-2ed2-f4df-0dc5-af164f027acf/artwork.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1862104925",
+      "title": "Enjoy Enjaami - Single",
+      "artistId": "a_732910303",
+      "releaseYear": 2021,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/41/e3/a241e385-b9e1-b378-9564-9c3aae40a4b8/25UM1IM25723.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1702730225",
+      "title": "Maari 2 (Original Motion Picture Soundtrack) - Single",
+      "artistId": "a_117922971",
+      "releaseYear": 2018,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/09/0b/4f/090b4ffb-f4eb-f975-ae79-ce5446eeabc8/718598836276.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1736706821",
+      "title": "Butta Bomma (Remix) [From \"Ala Vaikunthapurramuloo\"] - Single",
+      "artistId": "a_317563611",
+      "releaseYear": 2024,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/aa/48/46aa4863-c1ec-4574-e98e-80b8c1f3ef69/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1481685063",
+      "title": "Samajavaragamana (From \"Ala Vaikunthapurramuloo\") - Single",
+      "artistId": "a_317563611",
+      "releaseYear": 2019,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/98/c1/5398c1cf-7c16-24a6-bfa3-391dc6015376/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "al_1057567669",
+      "title": "Dilwale (Original Motion Picture Soundtrack)",
+      "artistId": "a_213157068",
+      "releaseYear": 2015,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/13/34/f51334f2-5e97-d82b-8fff-c935106d6450/mzm.joekxfas.jpg/600x600bb.jpg"
+    }
+  ]
+}

@@ -16,7 +16,7 @@ import { SongPlayerComponent } from './components/song-player/song-player.compon
   `,
   styles: [`
     .content-area {
-      padding-bottom: 100px; /* Space for player */
+      padding-bottom: 110px; /* Space for player */
     }
   `]
 })

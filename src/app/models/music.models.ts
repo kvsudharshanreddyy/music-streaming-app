@@ -8,6 +8,7 @@ export interface Song {
   duration: number; // in seconds
   url: string;
   imageUrl: string;
+  genre?: string;
 }
 
 export interface Artist {

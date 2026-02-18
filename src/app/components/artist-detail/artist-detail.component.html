@@ -1,9 +1,9 @@
 <div class="artist-detail-container" *ngIf="artist">
-    <div class="header" [style.backgroundImage]="'url(' + artist.imageUrl + ')'">
+    <div class="header no-image">
         <div class="overlay">
             <h1>{{artist.name}}</h1>
             <p class="bio">{{artist.bio}}</p>
-            <button mat-raised-button color="accent" (click)="playSong(songs[0])" *ngIf="songs.length > 0">
+            <button mat-flat-button class="play-btn" (click)="playSong(songs[0])" *ngIf="songs.length > 0">
                 <mat-icon>play_arrow</mat-icon> Play Top Tracks
             </button>
         </div>

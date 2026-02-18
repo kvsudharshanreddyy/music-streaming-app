@@ -19,27 +19,28 @@
         </div>
     </section>
 
-    <section class="featured">
-        <div class="sargam-badge">🎶 Discover New Beats 🎶</div>
-        <h2>Featured Songs</h2>
-        <div class="song-grid">
-            <mat-card *ngFor="let song of featuredSongs" class="song-card" (click)="playSong(song)">
-                <img mat-card-image [src]="song.imageUrl" [alt]="song.title">
-                <mat-card-content>
-                    <h3>{{ song.title }}</h3>
-                    <p>{{ song.artistName }}</p>
-                </mat-card-content>
-            </mat-card>
-        </div>
-    </section>
-
-    <section class="artists">
-        <h2>Popular Artists</h2>
-        <div class="artist-grid">
-            <div *ngFor="let artist of popularArtists" class="artist-item" [routerLink]="['/artist', artist.id]">
-                <img [src]="artist.imageUrl" [alt]="artist.name">
-                <span>{{ artist.name }}</span>
-            </div>
-        </div>
-    </section>
+    <mat-tab-group class="home-tabs">
+        <mat-tab label="Featured Songs">
+            <section class="featured">
+                <div class="sargam-badge">🎶 Discover New Beats 🎶</div>
+                <div class="song-grid">
+                    <mat-card *ngFor="let song of featuredSongs" class="song-card" (click)="playSong(song)">
+                        <img mat-card-image [src]="song.imageUrl" [alt]="song.title" appAnimateCover>
+                        <div class="title">{{ song.title }}</div>
+                        <div class="artist">{{ song.artistName }}</div>
+                    </mat-card>
+                </div>
+            </section>
+        </mat-tab>
+        <mat-tab label="Popular Artists">
+            <section class="artists">
+                <div class="artist-grid">
+                    <div *ngFor="let artist of popularArtists" class="artist-item"
+                        [routerLink]="['/artist', artist.id]">
+                        <span class="artist-name-badge">{{ artist.name }}</span>
+                    </div>
+                </div>
+            </section>
+        </mat-tab>
+    </mat-tab-group>
 </div>

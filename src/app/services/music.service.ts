@@ -1,34 +1,61 @@
 import { Injectable } from '@angular/core';
-import { Observable, of } from 'rxjs';
+import { HttpClient } from '@angular/common/http';
+import { Observable, map, shareReplay, of, catchError, throwError } from 'rxjs';
 import { Song, Artist, Album } from '../models/music.models';
-import { SONGS, ARTISTS, ALBUMS } from '../data/mock-data';
+// @ts-ignore
+import * as musicData from '../../m.json';
+
+interface MusicData {
+  songs: Song[];
+  artists: Artist[];
+  albums: Album[];
+}
 
 @Injectable({
   providedIn: 'root'
 })
 export class MusicService {
+  private dataUrl = '/assets/music-data.json';
+  private cache$: Observable<MusicData> | null = null;
+
+  constructor(private http: HttpClient) { }
+
+  private getData(): Observable<MusicData> {
+    if (!this.cache$) {
+      const cacheBuster = `?t=${new Date().getTime()}`;
+      this.cache$ = this.http.get<MusicData>(this.dataUrl + cacheBuster).pipe(
+        shareReplay(1),
+        catchError(err => {
+          console.error('Error fetching music data, using fallback:', err);
+          const data = (musicData as any).default || musicData;
+          return of(data as unknown as MusicData);
+        })
+      );
+    }
+    return this.cache$;
+  }
 
   getSongs(): Observable<Song[]> {
-    return of(SONGS);
+    return this.getData().pipe(map(data => data.songs));
   }
 
   getArtists(): Observable<Artist[]> {
-    return of(ARTISTS);
+    return this.getData().pipe(map(data => data.artists));
   }
 
   getAlbums(): Observable<Album[]> {
-    return of(ALBUMS);
+    return this.getData().pipe(map(data => data.albums));
   }
 
   getArtistById(id: string): Observable<Artist | undefined> {
-    return of(ARTISTS.find(a => a.id === id));
+    return this.getArtists().pipe(map(artists => artists.find(a => a.id === id)));
   }
 
   getSongsByArtist(artistId: string): Observable<Song[]> {
-    return of(SONGS.filter(s => s.artistId === artistId));
+    return this.getSongs().pipe(map(songs => songs.filter(s => s.artistId === artistId)));
   }
 
   getSongById(id: string): Observable<Song | undefined> {
-    return of(SONGS.find(s => s.id === id));
+    return this.getSongs().pipe(map(songs => songs.find(s => s.id === id)));
   }
 }

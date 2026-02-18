@@ -7,17 +7,23 @@ import { MatMenuModule } from '@angular/material/menu';
 import { MusicService } from '../../services/music.service';
 import { PlayerService } from '../../services/player.service';
 import { PlaylistService } from '../../services/playlist.service';
+import { HighlightPlayingDirective } from '../../directives/highlight-playing.directive';
 import { Song, Playlist } from '../../models/music.models';
+import { FormsModule } from '@angular/forms';
+import { SongFilterPipe } from '../../pipes/song-filter.pipe';
+import { MatFormFieldModule } from '@angular/material/form-field';
+import { MatInputModule } from '@angular/material/input';
 
 @Component({
     selector: 'app-song-list',
     standalone: true,
-    imports: [CommonModule, MatTableModule, MatButtonModule, MatIconModule, MatMenuModule],
+    imports: [CommonModule, MatTableModule, MatButtonModule, MatIconModule, MatMenuModule, HighlightPlayingDirective, SongFilterPipe, FormsModule, MatFormFieldModule, MatInputModule],
     templateUrl: './song-list.component.html',
     styleUrl: './song-list.component.css'
 })
 export class SongListComponent implements OnInit {
     songs: Song[] = [];
+    searchTerm: string = '';
     playlists: Playlist[] = [];
     displayedColumns: string[] = ['play', 'title', 'artist', 'duration', 'actions'];
 
